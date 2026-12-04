@@ -12,9 +12,9 @@ npm run dev
 ```
 
 Open [http://localhost:5173](http://localhost:5173). The frontend connects to the deployed Render API by default:
-`https://pdf-editor-backend-3qjl.onrender.com/api`.
+`https://pdf-editor-backend-3qjl.onrender.com/api`. In Vercel production builds, API calls use the same-origin `/api` route and [vercel.json](./vercel.json) proxies them to Render, avoiding browser CORS restrictions.
 
-To use a different API, set `VITE_API_BASE`. To run the included local Express demo instead, set it to `http://localhost:3001/api` and run `npm run dev:full`.
+For local development, set `VITE_API_BASE` to use a different API. To run the included local Express demo instead, set it to `http://localhost:3001/api` and run `npm run dev:full`. Do not set `VITE_API_BASE` to the Render URL in Vercel; production calls need to use the same-origin proxy.
 
 Run the production frontend build and API tests with:
 

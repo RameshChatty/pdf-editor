@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://pdf-editor-backend-3qjl.onrender.com/api/:path*"
+    }
+  ]
+}
