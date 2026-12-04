@@ -8,11 +8,13 @@ Requires Node.js 20 or later.
 
 ```sh
 npm install
-npm run dev:full
+npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173). The Express API runs on port 3001. Its local document files and JSON metadata are created in `data/`.
-Set `VITE_API_BASE` if the API is hosted at a different URL.
+Open [http://localhost:5173](http://localhost:5173). The frontend connects to the deployed Render API by default:
+`https://pdf-editor-backend-3qjl.onrender.com/api`.
+
+To use a different API, set `VITE_API_BASE`. To run the included local Express demo instead, set it to `http://localhost:3001/api` and run `npm run dev:full`.
 
 Run the production frontend build and API tests with:
 

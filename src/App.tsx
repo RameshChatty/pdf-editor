@@ -32,7 +32,7 @@ type VersionItem = { id: string; createdAt: string; size: number };
 type EditorTool = "select" | "highlight" | "rectangle" | "circle" | "draw" | "text" | "image" | "signature";
 type Operation = "merge" | "split" | "compress" | null;
 
-const apiBase = import.meta.env.VITE_API_BASE || "http://localhost:3001/api";
+const apiBase = import.meta.env.VITE_API_BASE || "https://pdf-editor-backend-3qjl.onrender.com/api";
 
 async function api<T>(url: string, init?: RequestInit): Promise<T> {
   const response = await fetch(`${apiBase}${url}`, init);
